@@ -249,6 +249,18 @@ void loop() {
   Serial.printf("P19:%d | P20:%d | P8:%d | GND:%d/%d | Fuga:P%d(%d) | Desvio:P%d(%d)\n",
                 v19, v20, v8, gndConectados, NUM_GND_PINS, pinFuga, mvFuga, pinFueraTol, mvFueraTol);
 
+  // Registro completo por pin (mV) para la tabla de validacion (Seccion 3)
+  String estadoStr = "RECUPERABLE";
+  if (pinFuga != -1 || faltaTierra || fueraDe10Porciento) estadoStr = "PELIGRO";
+  else if (pinFueraTol == -1 && p19_sano && p20_sano) estadoStr = "SANO";
+
+  Serial.printf("LOG|%s|GND:%d/6|", estadoStr.c_str(), gndConectados);
+  for (int i = 0; i < NUM_TEST_PINS; i++) {
+    if (nominalVsP1[i] == 0) continue;
+    Serial.printf("P%d:%d,", i + 2, lecturas[i]);
+  }
+  Serial.println();
+
   display.clearDisplay();
   display.setTextColor(SSD1306_WHITE);
   display.setTextSize(1);

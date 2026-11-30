@@ -113,3 +113,13 @@ Probador portátil de bolsillo basado en **ESP32 DevKit-C (30 pines)** para diag
 * **Conector FFC 21P compatible en LCSC/JLCPCB:** `HDGC 1.0K-FX-21PWB` (código LCSC **`C2914080`**, SMD horizontal, contacto inferior, paso `1.0 mm`).
 * **Versión CNC / Baquela `7 × 10 cm`:** Tamaño **`66 × 94 mm`**, pistas `0.4 mm`, separación `0.25 mm`, `J1_FFC` rotado `180°` en el borde superior mirando hacia afuera, `J2_OLED` abajo centro, `J3_LED` abajo izquierda, `R1` vertical a la derecha, zócalos del ESP32 en la cara inferior (`Bottom` espejeado).
 * **Alimentación portátil (opcional/externa):** Batería Li-Po `3.7 V` (`800–1000 mAh`, `JST-PH 2.0 mm`, ej. `C131337`), módulo `TP4056` USB-C de 6 pines con protección (`B+`, `B-`, `OUT+`, `OUT-`) y switch deslizante `SS12D00G6` (paso `2.54 mm`, ej. `C50377150`).
+
+---
+
+## 7. Estado Actual / Validación en Curso (Reporte Caso Aplicado — ECOLORS Impresoras)
+* **Proyecto académico:** *Estación modular de diagnóstico rápido de cabezales – ECOLORS Impresoras* (Edgar Felipe Reinoso Batanelo y Rodolfo Esteban Gutierrez Aragon · Tutor: William Londoño · Noviembre de 2026).
+* **Firmware actual en `probador_epson_l3110.ino`:** Incluye la línea `LOG|ESTADO|GND:X/6|P5:...,P21:...` por Serial (`115200 baud`) para registrar automáticamente las lecturas de todos los pines de los cabezales de prueba.
+* **Próximo paso al retomar en el portátil con Arduino:**
+  1. Subir `probador_epson_l3110.ino` al ESP32 (`115200 baud`, desconectando `D12`).
+  2. Medir cada cabezal de prueba y guardar la salida `LOG|...` del Monitor Serial junto con su estado real (bueno, gastado/tapado o dañado).
+  3. Usar esas mediciones para completar la **Sección 3 (Validación)**, la **Sección 2 (Montaje, cambios Ver.0→Ver.1 y Manual de Uso)** y los **10 casos del Piloto** del reporte.

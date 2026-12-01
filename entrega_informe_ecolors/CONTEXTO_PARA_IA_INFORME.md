@@ -115,6 +115,7 @@
 | `TABLA_MEDICIONES_ECOLORS.md` | Tabla resumen legible de las series `v2.1` y `v2.0` |
 | `mediciones_ecolors_v2_1.csv` / `mediciones_ecolors.csv` | Datos crudos por pin en CSV para Excel y gráficas |
 | `probador_epson_l3110_v2_3.ino` / `NOTAS_MOD_P2.md` | Firmware final calibrado (`v2.3`) y notas del mod `D5 + R2 → D35` |
+| `ESQUEMATICOS_Y_EVOLUCION_HARDWARE.md` | Esquemáticos y tablas de conexión de las 4 versiones (V1 placa directa, V2 4 pines en flex, V3 21 pines 1R, V4 21 pines 2R inversa) + PCB CNC Gerber final |
 | `anexos_y_plantillas/` | `Propuesta_Avalada_CA_ECOLORS.pdf` (entrega anterior firmada con 17 refs APA), `Gerber_probador_l3110_cnc_2026-11-26.zip`, `PCB_probador_l3110_cnc_2026-11-26.pdf`, `Plantilla_Propuesta_CA_Unibague.pdf`, `Plantilla_Reporte_CA_Unibague.pdf` |
 
 > **Nota para la IA del compañero:** lee `anexos_y_plantillas/Propuesta_Avalada_CA_ECOLORS.pdf` para extraer textualmente el marco teórico, las 17 referencias APA, la matriz de marco lógico (Tabla 2) y el cronograma de 8 semanas (Tabla 3), y cruza todo con las mediciones reales de `REPORTE_LLENADO_ECOLORS.md` y `COMPLEMENTO_SECCIONES_1_2_4.md`.

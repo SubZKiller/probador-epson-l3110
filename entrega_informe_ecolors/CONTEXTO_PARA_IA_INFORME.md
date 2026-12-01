@@ -4,13 +4,29 @@
 
 ---
 
-## 1. Datos Generales del Proyecto y Lineamientos de Formato
+## 1. Datos Generales de la Propuesta Avalada y Lineamientos de Formato
 
-- **Institución / Programa:** Universidad de Ibagué — Maestría en Gestión Industrial (MGI) · 5ta Opción de Grado – Ciclo-terminal (*Reporte del Caso Aplicado*).
-- **Título de trabajo:** *Estación modular de diagnóstico rápido de cabezales – ECOLORS Impresoras*
-- **Proponentes:** **Edgar Felipe Reinoso Batanelo** y **Rodolfo Esteban Gutierrez Aragon** *(completar código académico y C.C. según documento oficial)*.
-- **Tutor:** **William Londoño** *(completar afiliación/correo en portada)*.
-- **Empresa / Sector:** **ECOLORS Impresoras** (servicio técnico y mantenimiento de impresoras de inyección de tinta).
+- **Institución / Programa:** Universidad de Ibagué — Maestría en Gestión Industrial (MGI) · 5ta Opción de Grado – Ciclo Coterminal (*Reporte del Caso Aplicado*).
+- **Título oficial aprobado:** *Estación modular de diagnóstico rápido de cabezales para equipos de impresión en ECOLORS Impresoras*
+- **Proponentes:**
+  - **Edgar Felipe Reinoso Batanelo**, código `2420171034`, C.C. `1006116556`
+  - **Rodolfo Esteban Gutierrez Aragon**, código `2520221060`, C.C. `1104936923`
+- **Tutor:** Profesor **William Londoño**, Ingeniería Electrónica, `william.londono@unibague.edu.co` *(Propuesta avalada y firmada en `anexos_y_plantillas/Propuesta_Avalada_CA_ECOLORS.pdf`)*.
+- **Área(s) de aplicación:** Gestión de operaciones y estandarización de procesos de servicio técnico; Diagnóstico y mantenimiento de equipos de impresión.
+- **Empresa / Sector:** **ECOLORS Impresoras** (Sector servicios: mantenimiento y reparación de impresoras).
+- **Palabras clave:** diagnóstico de fallas; cabezales de impresión; estación de pruebas.
+
+### Objetivos Aprobados en la Propuesta (Respetar Exactos en el Informe)
+- **Objetivo General:** Diseñar e implementar una estación modular de diagnóstico rápido de cabezales de impresión en ECOLORS Impresoras, a partir del diagnóstico del proceso actual, para reducir el tiempo de diagnóstico de fallas sin comprometer la seguridad de los equipos.
+- **Objetivo Específico A:** Caracterizar el proceso actual de diagnóstico de cabezales mediante una línea base de tiempos, repeticiones e incidencias, y definir con ella los requerimientos de la estación y un protocolo estandarizado de pruebas.
+- **Objetivo Específico B:** Diseñar y construir un prototipo funcional de la estación modular para los cabezales priorizados, que cumpla los requerimientos técnicos y de seguridad definidos.
+- **Objetivo Específico C:** Validar el funcionamiento de la estación y su protocolo mediante pruebas en banco y una prueba piloto, comparando el tiempo de diagnóstico, la repetición de pruebas y las incidencias frente a la línea base.
+
+### Metas del Marco Lógico (Tabla 2 de la Propuesta Avalada)
+- **Fin:** Reducción de la mediana del tiempo de diagnóstico `≥ 30 %` frente a la línea base; `0` incidencias.
+- **Objetivo A:** `≥ 10` casos en línea base y protocolo aprobado; `100 %` entregables.
+- **Objetivo B:** `Ver.0` (sem. 1), `Ver.1` al `100 %` (sem. 3), montaje con `SPI ≥ 0,90`.
+- **Objetivo C:** Concordancia en banco `≥ 90 %`; menor repetición de pruebas que en línea base; piloto e informe final con acta de socialización.
 
 ### Reglas Obligatorias de `Plantilla_Reporte_CA_Unibague.pdf`
 1. **Extensión y formato:** papel **carta**, letra **Times New Roman 11**, márgenes **2,5 cm** en todos los extremos, interlineado **1,15 o 1,50**, máximo **15 páginas**, entrega final en **PDF**.
@@ -26,22 +42,27 @@
    - Mayúsculas solo al inicio de párrafo, títulos, nombres propios (`ECOLORS`, `Epson`) y referencias a `Tabla 1`, `Figura 1`, etc. Negrilla únicamente en títulos de 1.º, 2.º o 3.er nivel.
    - Toda `Tabla` y `Figura` debe **llamarse dentro del texto**, llevar título centrado **arriba** (en Times 11) y fuente **abajo** si no es propia.
    - Uso del **Sistema Internacional de unidades** (`mV`, `kΩ`, `mm`, `min`, `s`, `V`, `mA`), cifras alineadas a la derecha con igual número de decimales y textos a la izquierda.
-4. **Referencias bibliográficas (CRÍTICO para aval):**
-   - Estilo **APA (7.ª edición)** o **IEEE** de forma consistente en todo el documento.
-   - **Mínimo 10 citas de referencia científica** publicadas en **revistas indexadas**, preferiblemente **en idioma inglés** y con antigüedad **no mayor a 10 años** (2016–2026). *(En la carpeta actual aún faltan estas 10 referencias científicas indexadas; la IA que redacte el informe debe buscarlas y verificarlas con DOI/URL real).*
+4. **Referencias bibliográficas (YA CUBIERTAS EN LA PROPUESTA AVALADA):**
+   - Estilo **APA (7.ª edición)** o **IEEE** consistente en todo el documento.
+   - **Mínimo 10 citas científicas** publicadas en revistas indexadas en inglés ≤ 10 años. **La Propuesta Avalada ya incluye 17 referencias APA completas y verificadas** (Wang et al., 2020; Esteban et al., 2017; Carvalho et al., 2023; Hill et al., 2018; Gijo et al., 2019; Arlinghaus & Knizkov, 2020; Antosz et al., 2022; Ballesteros-Pérez et al., 2019; Bonvoisin et al., 2016; Cai et al., 2017; Camburn et al., 2017; Hoath, 2016; Lohse, 2022; Kumar et al., 2013; EN 13306:2017; Ortegón et al., 2005; INNPULSA & Swisscontact, 2017). Úsalas y cítalas en el informe final.
 
 ---
 
 ## 2. Impacto Operativo Confirmado por el Dueño de ECOLORS (Antes vs. Después)
 
-Dato directo reportado por el dueño de **ECOLORS Impresoras**:
-- **Proceso actual (Línea base sin estación):** el diagnóstico de un cabezal tarda **8 días** antes de poder llegar a probarse en máquina (debido a la cola de recepción, desmontaje completo y disponibilidad de equipo de prueba).
-- **Proceso nuevo (con la estación modular ESP32):** cuando el cliente llega con la impresora apagada y se conecta el dispositivo, el diagnóstico se realiza **en presencia del cliente en solo ~15 minutos** (acceso al flex, lectura eléctrica en segundos y veredicto inmediato por semáforo LED/OLED).
-- **Valor estratégico para ECOLORS:**
-  1. Reducción del tiempo de respuesta al cliente de **8 días → 15 minutos** (~99,87 % menos tiempo de espera).
+- **Tabla 1 de la Propuesta Avalada (situación general reportada inicialmente):** tiempo de diagnóstico `≈ 4 días`, tiempo de reparación `≈ 8 días`, tiempo total de atención `≈ 12 días`, capacidad máxima de recepción `20 equipos/semana`.
+- **Dato operativo específico para cabezales confirmado por el dueño de ECOLORS (30 nov 2026):**
+  - **Línea base antes de llegar a máquina:** un cabezal tarda hasta **8 días** antes de poder probarse en máquina (cola de recepción, desmontaje completo y espera de equipo de prueba).
+  - **Proceso nuevo con la estación modular ESP32:** cuando el cliente llega con la impresora apagada y se conecta el dispositivo, el diagnóstico se realiza **en presencia del cliente en solo ~15 minutos** (acceso al flex, lectura eléctrica en segundos y veredicto inmediato por semáforo LED/OLED).
+- **Valor estratégico para ECOLORS (cumple ampliamente la meta `≥ 30 %` de reducción):**
+  1. Reducción del tiempo de espera/diagnóstico frente al cliente de **4 a 8 días → 15 minutos**.
   2. **Generación de credibilidad y transparencia** frente al cliente al mostrarle en vivo en pantalla OLED el estado eléctrico de su cabezal.
   3. **Protección de placas madre del taller:** evita montar cabezales con cortos ocultos (como fugas `P2 ↔ P20`) que queman los transistores de potencia (`~42 V`).
-  4. **Rescate de cabezales recuperables:** evita descartar cabezales eléctricamente sanos que solo están obstruidos por tinta seca y pueden recuperarse con lavado ultrasónico.
+  4. **Rescate de cabezales recuperables:** evita descartar cabezales eléctricamente sanos (`Marcado 1..6`) que solo están obstruidos por tinta seca y pueden recuperarse con lavado ultrasónico.
+
+### Contraste Técnico Importante para Discusión de Resultados (Propuesta vs. Banco Real)
+- En la **Fase 4 de la Propuesta** se planteó como hipótesis inicial una caída esperada en dos pines de **`880 mV` y `1200 mV`**.
+- Al construir y probar en banco real con ESP32 + `R1 = 3,3 kΩ` sobre cabezales sanos confirmados (`J`, `JS`, `A`), se determinó empíricamente que los dos pines principales (`P19` y `P20`) marcan **`616 mV`** y **`689 mV`** (no `880/1200 mV`), que los cabezales usados funcionales (`JS`) presentan caídas naturales en `P8–P17` (`2326–2655 mV`) mientras los nuevos (`J`, `A`) miden `3124 mV`, y que además era indispensable añadir la prueba en inversa en **`P2` (`D5 + R2 → D35`)** para detectar cortocircuitos como `P2 ↔ P20` (`rev`). Documentar este ajuste empírico entre la hipótesis de la Propuesta y la calibración real en banco fortalece la sección de **Resultados y Discusión** (prototipado iterativo según Camburn et al., 2017).
 
 ---
 
@@ -94,6 +115,6 @@ Dato directo reportado por el dueño de **ECOLORS Impresoras**:
 | `TABLA_MEDICIONES_ECOLORS.md` | Tabla resumen legible de las series `v2.1` y `v2.0` |
 | `mediciones_ecolors_v2_1.csv` / `mediciones_ecolors.csv` | Datos crudos por pin en CSV para Excel y gráficas |
 | `probador_epson_l3110_v2_3.ino` / `NOTAS_MOD_P2.md` | Firmware final calibrado (`v2.3`) y notas del mod `D5 + R2 → D35` |
-| `anexos_y_plantillas/` | `Gerber_probador_l3110_cnc_2026-11-26.zip`, `PCB_probador_l3110_cnc_2026-11-26.pdf`, `Plantilla_Propuesta_CA_Unibague.pdf`, `Plantilla_Reporte_CA_Unibague.pdf` |
+| `anexos_y_plantillas/` | `Propuesta_Avalada_CA_ECOLORS.pdf` (entrega anterior firmada con 17 refs APA), `Gerber_probador_l3110_cnc_2026-11-26.zip`, `PCB_probador_l3110_cnc_2026-11-26.pdf`, `Plantilla_Propuesta_CA_Unibague.pdf`, `Plantilla_Reporte_CA_Unibague.pdf` |
 
-> **Nota para el compañero:** en el envío del usuario venían las plantillas en blanco de la Universidad de Ibagué (`Plantilla_Propuesta_CA_Unibague.pdf` y `Plantilla_Reporte_CA_Unibague.pdf`). Si tienen el documento ya redactado de la **entrega anterior (Propuesta CA ya llena)** con sus títulos, objetivos aprobados, códigos estudiantiles y bibliografía previa, súbanlo también a esta carpeta para mantener coherencia 100 % con los objetivos aprobados.
+> **Nota para la IA del compañero:** lee `anexos_y_plantillas/Propuesta_Avalada_CA_ECOLORS.pdf` para extraer textualmente el marco teórico, las 17 referencias APA, la matriz de marco lógico (Tabla 2) y el cronograma de 8 semanas (Tabla 3), y cruza todo con las mediciones reales de `REPORTE_LLENADO_ECOLORS.md` y `COMPLEMENTO_SECCIONES_1_2_4.md`.

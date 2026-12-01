@@ -14,7 +14,7 @@ Esta carpeta (`entrega_informe_ecolors`) reúne todo lo ya diligenciado de **Est
 - **`TABLA_MEDICIONES_ECOLORS.md`**, **`mediciones_ecolors_v2_1.csv`** y **`mediciones_ecolors.csv`**: datos completos por pin para gráficas o anexos en Excel.
 - **`COMPLEMENTO_SECCIONES_1_2_4.md`**: ya incluye **Mapa del proceso actual**, **Diagrama de Ishikawa (6M)**, **5 Porqués**, **distancia de calibración `{J, JS, A}` vs. `Marcado 1–8`**, **pies de foto**, **plantillas de Tabla 3 y Costos/SPI/CPI** con fórmulas, y **borradores de Actas (Revisión de protocolo, Socialización con ECOLORS y Aval del tutor)**.
 - **`probador_epson_l3110_v2_3.ino`** y **`NOTAS_MOD_P2.md`**: código final calibrado (`J, JS, A`, `±8 / 15 mV`, alertas `>= 40 mV`) y esquema del mod `D5 + R2 3.3k → D35`.
-- **`anexos_y_plantillas/`**: `Gerber_probador_l3110_cnc_2026-11-26.zip`, `PCB_probador_l3110_cnc_2026-11-26.pdf`, `Plantilla_Propuesta_CA_Unibague.pdf` y `Plantilla_Reporte_CA_Unibague.pdf`.
+- **`anexos_y_plantillas/`**: `Propuesta_Avalada_CA_ECOLORS.pdf` (entrega anterior aprobada y firmada con códigos, objetivos y 17 referencias APA), `Gerber_probador_l3110_cnc_2026-11-26.zip`, `PCB_probador_l3110_cnc_2026-11-26.pdf`, `Plantilla_Propuesta_CA_Unibague.pdf` y `Plantilla_Reporte_CA_Unibague.pdf`.
 
 ---
 
@@ -44,8 +44,8 @@ Esta carpeta (`entrega_informe_ecolors`) reúne todo lo ya diligenciado de **Est
     - Poner el **nombre del técnico que atendió** y la **fecha en que se comunicó el diagnóstico**.
     - *(Opcional: si además se hace limpieza ultrasónica a `Marcado 1..6`, agregar el resultado post-lavado como evidencia extra).*
 
-### 4. Cierre, Bibliografía y Entrega Anterior *(Tabla 5, Referencias y Página final)*
+### 4. Cierre y Firmas *(Tabla 5 y Página final)*
 15. **Acta, correo o carta de socialización con ECOLORS** (evidencia de entrega/presentación en el taller — Tabla 5).
-16. **Mínimo 10 citas científicas indexadas (APA 7.ª ed. o IEEE):** publicadas en revistas indexadas, preferiblemente en inglés y con antigüedad ≤ 10 años (requisito obligatorio de `Plantilla_Reporte_CA_Unibague.pdf`).
-17. **Subir la Propuesta CA ya redactada de la entrega anterior** (los PDFs adjuntados eran las plantillas en blanco; si tienen la versión llena con sus objetivos aprobados y códigos de estudiante, añadirla para coherencia).
-18. **Revisión del borrador por el tutor (William Londoño), firma de aval y fecha** en la página final (máximo 15 páginas en Times New Roman 11, PDF).
+16. **Revisión del borrador por el tutor (William Londoño), firma de aval y fecha** en la página final (máximo 15 páginas en Times New Roman 11, PDF).
+
+*(Nota: Las 10+ citas científicas indexadas y los datos generales/objetivos de la Propuesta YA quedaron cubiertos en `anexos_y_plantillas/Propuesta_Avalada_CA_ECOLORS.pdf` y resumidos en `CONTEXTO_PARA_IA_INFORME.md`).*

@@ -33,7 +33,7 @@ Esta carpeta (`entrega_informe_ecolors`) reúne todo lo ya diligenciado de **Est
 
 ### 2. Estación, montaje y costos *(Sección 4.2, 4.4 y Tabla 5)*
 10. **Fotos del prototipo Ver.0 (MÍNIMO)** y **fotos del Ver.1** (montaje en cables / protoboard / PCB, OLED y LED encendidos) para Sección 4.2.
-11. **Precio de cada instrumento y material (MÍNIMO):** completar la columna `[COMPLETAR FACTURA]` en la tabla de `REPORTE_LLENADO_ECOLORS.md` (ESP32, OLED, WS2812B, conector FFC, resistencias, cables/baquela, etc.) y adjuntar cotización o factura en Sección 4.4.
+11. **Precios de materiales restantes:** ya están cargados ESP32 (`$54.000`), OLED (`$22.000`), Jumpers ×60 (`$24.000`), baquela doble cara (`$3.000`) y quemado/perforado CNC (`$100.000`) = **`$203.000 COP`**; solo faltan el valor de LED WS2812B, conector FFC 21P (si se compró o fue reciclado), resistencias `3.3 kΩ` y adjuntar cotizaciones/facturas en Sección 4.4.
 12. **Horas dedicadas al montaje por cada proponente:** horas trabajadas por Edgar Felipe Reinoso Batanelo y Rodolfo Esteban Gutierrez Aragon (Sección 4.4).
 13. **Avance y gasto semanal para SPI y CPI:** tabla semanal de avance planeado vs. real y costo presupuestado vs. ejecutado (Sección 4.4 y Tabla 5).
 

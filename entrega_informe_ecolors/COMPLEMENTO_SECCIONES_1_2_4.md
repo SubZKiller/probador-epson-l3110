@@ -113,14 +113,17 @@ flowchart LR
 ### 2.2 Plantilla de Costos de Materiales y Mano de Obra (Sección 4.4)
 | Ítem | Cantidad | Valor unitario (`COP`) | Subtotal (`COP`) | Soporte |
 |---|---:|---:|---:|---|
-| ESP32 DevKit-C (30 pines) | 1 | `[PRECIO_1]` | `= 1 * PRECIO_1` | `[Factura/Cotización]` |
-| Pantalla OLED 0.96" I2C SSD1306 | 1 | `[PRECIO_2]` | `= 1 * PRECIO_2` | `[Factura/Cotización]` |
-| LED RGB WS2812B (módulo/píxel) | 1 | `[PRECIO_3]` | `= 1 * PRECIO_3` | `[Factura/Cotización]` |
-| Conector FFC 21 pines paso `1.0 mm` | 1 | `[PRECIO_4]` | `= 1 * PRECIO_4` | `[Reciclado / Factura]` |
-| Resistencias `3.3 kΩ` (1/4 W) | 2 | `[PRECIO_5]` | `= 2 * PRECIO_5` | `[Factura/Cotización]` |
-| Cables jumper / protoboard / baquela | 1 kit | `[PRECIO_6]` | `= 1 * PRECIO_6` | `[Factura/Cotización]` |
-| Kit portátil *(Li-Po + TP4056 + switch, si se usó)* | 1 | `[PRECIO_7 o 0]` | `= PRECIO_7` | `[Factura / N/A]` |
-| **Total Materiales (`C_mat`)** | — | — | **`= SUMA(PRECIO_1..7)`** | — |
+| ESP32 DevKit-C (30 pines) | 1 | `54.000` | `54.000` | Dato real confirmado |
+| Pantalla OLED 0.96" I2C SSD1306 | 1 | `22.000` | `22.000` | Dato real confirmado |
+| Cables jumper (paquetes × 10 u.) | 6 (`60 u.`) | `4.000` | `24.000` | Dato real confirmado |
+| Baquela doble cara | 1 | `3.000` | `3.000` | Dato real confirmado |
+| Quemado y perforado de la baquela (PCB CNC) | 1 | `100.000` | `100.000` | Dato real confirmado |
+| LED RGB WS2812B (módulo/píxel) | 1 | `[PRECIO_LED]` | `= 1 * PRECIO_LED` | `[Factura/Cotización]` |
+| Conector FFC 21 pines paso `1.0 mm` | 1 | `[PRECIO_FFC o 0]` | `= 1 * PRECIO_FFC` | `[Reciclado / Factura]` |
+| Resistencias `3.3 kΩ` (1/4 W) | 2 | `[PRECIO_RES]` | `= 2 * PRECIO_RES` | `[Factura/Cotización]` |
+| Kit portátil *(Li-Po + TP4056 + switch, si aplica)* | 1 | `[PRECIO_BAT o 0]` | `= PRECIO_BAT` | `[Factura / N/A]` |
+| **Subtotal confirmado hasta ahora** | — | — | **`203.000 COP`** | *(Faltan LED, FFC y R1/R2 si no fueron reciclados/incluidos)* |
+| **Total Materiales (`C_mat`)** | — | — | **`= 203.000 + faltantes`** | — |
 
 **Horas de montaje y desarrollo por proponente (Sección 4.4):**
 - **Edgar Felipe Reinoso Batanelo:** `[HORAS_EDGAR]` h × `[TARIFA_HORA]` = `[COSTO_EDGAR]`

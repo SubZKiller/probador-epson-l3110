@@ -11,12 +11,13 @@
 ### 2.1 Lista de instrumentos y materiales usados (4.2)
 | Categoría | Elemento / Especificación | Función en la estación | Precio / Factura |
 |---|---|---|---|
-| Microcontrolador | ESP32 DevKit-C (30 pines, USB-Serial CH340) | Control de escaneo por pines, lectura ADC en mV, diagnóstico y salida Serial | `[COMPLETAR FACTURA]` |
-| Pantalla | OLED 0.96" I2C SSD1306 (`GM009605 v4.3`, dir. `0x3C`, `VCC` a `5V/VIN`, `SDA=GPIO21`, `SCL=GPIO22`) | Visualización local de estado, voltaje en `P19/P20`, fugas y alertas `>= 40 mV` | `[COMPLETAR FACTURA]` |
+| Microcontrolador | ESP32 DevKit-C (30 pines, USB-Serial CH340) | Control de escaneo por pines, lectura ADC en mV, diagnóstico y salida Serial | `$54.000 COP` |
+| Pantalla | OLED 0.96" I2C SSD1306 (`GM009605 v4.3`, dir. `0x3C`, `VCC` a `5V/VIN`, `SDA=GPIO21`, `SCL=GPIO22`) | Visualización local de estado, voltaje en `P19/P20`, fugas y alertas `>= 40 mV` | `$22.000 COP` |
 | Indicador visual | 1× LED RGB WS2812B (`DIN` en `GPIO 15`, `5V`, `GND`) | Semáforo rápido de estado (Azul / Verde / Amarillo / Rojo) | `[COMPLETAR FACTURA]` |
-| Conector de prueba | Conector FFC 21 pines, paso `1.0 mm` (reciclado / ref. `HDGC 1.0K-FX-21PWB`, LCSC `C2914080`) | Interfaz física sin daño hacia el flex del cabezal Epson L3110 / FA04000 | `[COMPLETAR FACTURA]` |
+| Conector de prueba | Conector FFC 21 pines, paso `1.0 mm` (reciclado / ref. `HDGC 1.0K-FX-21PWB`, LCSC `C2914080`) | Interfaz física sin daño hacia el flex del cabezal Epson L3110 / FA04000 | `[COMPLETAR / RECICLADO]` |
 | Resistencias | 2× resistencias `3.3 kΩ` (`R1` en `3V3 ↔ GPIO34`; `R2` en `D5 ↔ GPIO35`, código naranja-naranja-rojo-dorado) | `R1`: pull-up de lectura en `P1`; `R2`: limitación de corriente (`≤ 1 mA`) y excitación directa/inversa en `P2` | `[COMPLETAR FACTURA]` |
-| Interconexión / Montaje | Cables jumper / protoboard *(y/o PCB baquela `7×10 cm`, diseño `66×94 mm`)* | Conexión modular entre ESP32, FFC 21P, OLED y LED | `[COMPLETAR FACTURA]` |
+| Cableado de prototipo | Cables jumper × 60 (`$4.000 COP` cada 10) | Interconexión modular en prototipo Ver.0 / Ver.1 | `$24.000 COP` |
+| Placa PCB / Montaje | Baquela doble cara (`$3.000 COP` unidad) + quemado y perforado CNC (`$100.000 COP`) | Montaje definitivo en PCB `66×94 mm` | `$103.000 COP` |
 | Instrumento auxiliar | Multímetro digital (escala diodo / continuidad) | Verificación cruzada en laboratorio de pines `P2 ↔ P20` y calibración | Ya disponible en taller |
 | Software / Registro | Arduino IDE + Monitor Serial (`115200 baud`) | Carga de firmware y registro automático de líneas `LOG\|...` | N/A (software libre) |
 | Alimentación portátil *(opcional)* | Batería Li-Po `3.7 V` (`JST-PH 2.0 mm`) + módulo cargador `TP4056` USB-C + switch `SS12D00` | Operación autónoma de bolsillo sin PC | `[COMPLETAR SI APLICA]` |
